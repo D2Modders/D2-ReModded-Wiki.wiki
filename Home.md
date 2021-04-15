@@ -1,4 +1,4 @@
-# Welcome to the D2-ReModded-Wiki wiki!
+# Welcome to the D2 ReModded: Road to Destruction Wiki!
 
 ### Visual Changes
 
