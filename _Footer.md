@@ -1,1 +1,1 @@
-![Diablo 2](https://imgur.com/a/Oc0WI3Q)
+![Diablo 2](https://i.imgur.com/CcqbLuu.png)
