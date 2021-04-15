@@ -1,0 +1,1 @@
+![Diablo 2](https://cdn.arstechnica.net/wp-content/uploads/2021/02/Screenshot-1831-800x450.png)
