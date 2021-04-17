@@ -1,5 +1,5 @@
 # Welcome to the D2 ReModded: Road to Destruction Wiki!
-![D2 Remodded: Road to Destruction](https://raw.githubusercontent.com/D2Modders/D2-ReModded-Wiki/main/d2r_crop.gif)
+![D2 Remodded: Road to Destruction](https://raw.githubusercontent.com/D2Modders/D2-ReModded-Wiki/main/d2r_tenor_crop.gif)
 
 The fabric of your story unfolds and is stained by the blood of the demons that you slay.
 You follow the road to the east and destroy countless legions that stand in your way and begin to wonder if Baal's title "Lord of Destruction" really is describing you.
