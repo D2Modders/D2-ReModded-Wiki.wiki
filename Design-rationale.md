@@ -58,14 +58,27 @@ Main issue: there is very little incentive to play through the game with new cha
 -- Disused Fane (In Kurast Bazaar)
 
 -- Forgotten Reliquary (In Upper Kurast)
-Act 3 	24 	54 	85 	Forgotten Temple (In Upper Kurast)
-Act 3 	24 	54 	85 	Ruined Fane (In Kurast Causeway)
-Act 3 	24 	54 	85 	Disused Reliquary (In Kurast Causeway) 
+
+-- Forgotten Temple (In Upper Kurast)
+-- Ruined Fane (In Kurast Causeway)
+-- Disused Reliquary (In Kurast Causeway) 
 
 - Act 4:
 
-## Rationale:
+-- Plains of Despair
 
+-- Lost City
+
+- Act 5:
+
+--
+
+-- 
+
+-- 
+
+## Rationale:
+The more rewards that can be given in each area, the more those areas will be played. Rewards given based on risk/reward will feel rewarding for the players. If each area can give a chance to provide a special type of item or a specific item, those areas will also be played more. 
 
 # Difficulty
 Main issue: Diablo 2 is too easy, even when playing Solo Self Found.
@@ -78,6 +91,7 @@ Main issue: Diablo 2 is too easy, even when playing Solo Self Found.
 
 -- Add superunique boss to Sewers lvl 2
 
+-- Add higher monster levels to areas that are not directly involved in completing each act.
 
 
 # Mercenary imbalance
@@ -139,23 +153,43 @@ Main issue: mercenaries are currently not balanced very well, making Act 2 or 3 
 -- Nightmare: might 
 -- Hell: concentration
 
-# Time consumption
+# Time consumption - grind
 Main issue: playing Single Player is vastly different from Battle.net online play. The game drops are not single player friendly and it takes too long to find good items for a particular char. 
 
 ## Solution proposal
+- Better rune drops.
+
+- More unique/rare/set item drops.
+
+- Targeted farming in designated areas for the most sought after items (the best items should be farmed in end-game areas, though)
+
+- more TBA
 
 # End Game content
-Main issue:
+Main issue: the game gets stale after Baal and Cows Hell. Repetitive end game grind makes little sense once a char is strong enough.
 ## Solution proposal
+- Maps
+- Stronger ubers
+- Stronger Dclone
+- End game items
+- End game personalized set items.
+- ...TBA
 
 # Useless weapons
 Main issue: Polearms, axes, mauls, crossbows are all outshined by other weapons that are far superior.
 ## Solution proposal
-Give each weapon type a unique base ability:
+Give each weapon type a unique base ability. Unique items of this type will be changed so some might not have the abilities (axes and polearms for example):
 - Polearms: Open wounds, increase range
 - Axes: Critical strike, increase range
 - Mauls: Crushing blow
 - Crossbows: physical pierce, crushing blow
+
+# Diversity in items for better decisions
+Main issue: some builds and item types are solely BIS. 
+
+## Solution proposal
+- Add 2 x unique elite bows
+- Add 
 
 # Useless armors:
 Main issue: Metal armors (with the exception of Archon Plates) have too high a str req and provide too little defense to matter. Elite soft armors are far superior than their metal counterparts. 
