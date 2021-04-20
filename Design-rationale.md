@@ -29,7 +29,7 @@ Main issue: Diablo 2 is too easy, even when playing Solo Self Found.
 ## Solution proposal:
 - make central quests necessary for progression through the acts harder:
 
--- 
+-- add low level crafting from act 2
 
 -- Halls of the Dead
 
@@ -118,10 +118,72 @@ Main issue: Metal armors (with the exception of Archon Plates) have too high a s
 - Add flat damage and magic reduction to Elite soft armors.
 
 # Useless skills
+TBA listed.
 
 # Useless attributes
 Main issue: str, dex, vit and energy are very generic and only have little impact on the build type of each char. Energy is the worst offender as it is never useful 
 ## Solution proposal
+- add new bonuses to each char for each type of attributes added
+- Sorc
 
+-- str:
+
+-- dex: 
+
+-- vit:
+
+-- energy:
+
+- Amazon
+
+- Sorc
+
+-- str:
+
+-- dex: 
+
+-- vit:
+
+-- energy:
+
+- Assassin:
+
+-- str:
+
+-- dex: 
+
+-- vit:
+
+-- energy:
+
+- Barbarian
+
+-- str:
+
+-- dex: 
+
+-- vit:
+
+-- energy:
+
+- Druid
+
+-- str:
+
+-- dex: 
+
+-- vit:
+
+-- energy:
+
+- Paladin
+
+-- str:
+
+-- dex: 
+
+-- vit:
+
+-- energy:
 # Horadric Cube
 ## Solution proposal
