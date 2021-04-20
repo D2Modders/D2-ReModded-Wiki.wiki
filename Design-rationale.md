@@ -7,62 +7,90 @@ Main issue: there is very little incentive to play through the game with new cha
 ## Solution proposal
 - Make all Act bosses drop minimum drop a unique or a set item on quest completion.
 - Make all less-played areas have better drops, higher level monsters for better exp, as well as possibility to target farm items in those areas. Areas in Act 1 could for example be buffed the following way:
+
 -- Tamoe Highland - add superunique boss with target drops
+
 -- The Cave - add more sparkly chests, add more unique monsters, add superunique boss
+
 -- The Hole - add more sparkly chests, add more unique monsters, add superunique boss
+
 -- The Pit, add more sparkly chests, add more unique monsters, add superunique boss
+
 -- Underground Passage, add more sparkly chests, add more unique monsters, add superunique boss
+
 -- Crypt, add more sparkly chests, add more unique monsters, add superunique boss
+
 -- Mausoleum, add more sparkly chests, add more unique monsters, add superunique boss
+
 -- Barracks, increase the quest reward (give an item used for crafting or transmuting, give a class-specific item)
 
 # Difficulty
 Main issue: Diablo 2 is too easy, even when playing Solo Self Found.
 ## Solution proposal:
 - make central quests necessary for progression through the acts harder:
+
 -- 
+
 -- Halls of the Dead
 
 # Mercenary imbalance
 Main issue: mercenaries are currently not balanced very well, making Act 2 or 3 mercs the de facto best choice.
 
 ## Solution proposal
-- Add auras to all mercenaries.
+- Add auras to all mercenaries. However, we avoid the following auras as they are OP: holy freeze, conviction, salvation, fanaticism, sanctuary
 - Make auras better based on difficulty, so player can swap out mercs or progress the same type of merc
 - Act 1 mercs
+
 -- Normal Fire: fire arrow, vigor aura
--- Nightmare Fire: exploding arrow, 
--- Hell Fire: immolation arrow, 
--- Normal Cold: cold arrow, 
--- Nightmare Cold: ice arrow, 
--- Hell Cold: freezing arrow, 
 
-- Act 2 mercs
--- Normal Combat
--- Nightmare Combat
--- Hell Combat
--- Normal Offensive
--- Nightmare Offensive
--- Hell Offensive 
--- Normal Defensive
--- Nightmare Defensive
--- Hell Defensive
+-- Nightmare Fire: exploding arrow, vigor aura
 
-- Act 3 mercs: all mercs cast shiver armor
+-- Hell Fire: immolation arrow, prayer aura
+
+-- Normal Cold: cold arrow, meditation aura
+
+-- Nightmare Cold: ice arrow, meditation aura
+
+-- Hell Cold: freezing arrow, prayer aura
+
+- Act 2 mercs (combat mercs removed)
+
+-- Normal Offensive: jab, thorns aura
+
+-- Nightmare Offensive: jab, thorns aura
+
+-- Hell Offensive: jab, blessed aim aura
+
+-- Normal Defensive: defiance aura
+
+-- Nightmare Defensive: jab, defiance aura
+
+-- Hell Defensive: jab, redemption aura
+
+- Act 3 mercs: (all mercs cast shiver armor)
+
 -- Normal Fire: fire bolt, fire resist aura
--- Nightmare Fire: fire ball, 
--- Hell Fire: hydra, 
--- Normal Cold: ice bolt, 
--- Nightmare Cold: glacial spike,
--- Hell Cold: blizzard,
--- Normal Lightning: lightning, 
--- Nightmare Lightning: chain lightning, 
--- Hell Lightning: static field, 
+
+-- Nightmare Fire: fire ball, fire resist
+
+-- Hell Fire: hydra, holy fire
+
+-- Normal Cold: ice bolt, cold resist aura
+
+-- Nightmare Cold: glacial spike, cold resist aura
+
+-- Hell Cold: blizzard, aura??
+
+-- Normal Lightning: lightning, lightning resist aura
+
+-- Nightmare Lightning: chain lightning, lightning resist aura
+
+-- Hell Lightning: static field, holy lightning aura
 
 - Act 5 mercs
--- Normal:
--- Nightmare:
--- Hell:
+-- Normal: might
+-- Nightmare: might 
+-- Hell: concentration
 
 # Time consumption
 Main issue: playing Single Player is vastly different from Battle.net online play. The game drops are not single player friendly and it takes too long to find good items for a particular char. 
