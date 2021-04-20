@@ -1,20 +1,15 @@
-Diablo 2 is, arguably, the second-most influential game of all things Action Role Playing Games (ARPGs). The original Diablo was the first.
+Diablo 2 is arguably the second-most influential game of all things Action Role Playing Games (ARPGs). The original Diablo was the first.
 
 Diablo 2 vanilla is not without its problems, however. In the following we chisel out the most harrowing game play and mechanics issues and propose solutions. The goal is to have a rationale where problem, principle, solutions and vision go hand in hand. All things can later be tweaked.
 
 # Progression
-Main issue: there is very little incentive to play through the game with new chars and most chars will rush to Hell difficulty.
+Main issue: there is very little incentive to play through the game with new chars and most chars will rush to Hell difficulty. Many items become obsolete in new acts and new difficulties. 
+
 ## Solution proposal
 - Make all Act bosses drop minimum drop a unique or a set item on quest completion.
+- Add low level crafting starting from act 2 (see cube recipes later).
+- Add new orbs/shards/stones that enable new cube recipes to upgrade existing gear (see cube recipes later).
 - Make all less-played areas have better drops, higher level monsters for better exp, as well as possibility to target farm items in those areas. Areas in Act 1 could for example be buffed the following way:
-
--- Tamoe Highland - add superunique boss with target drops
-
--- The Cave - add more sparkly chests, add more unique monsters, add superunique boss
-
--- The Hole - add more sparkly chests, add more unique monsters, add superunique boss
-
--- The Pit, add more sparkly chests, add more unique monsters, add superunique boss
 
 -- Underground Passage, add more sparkly chests, add more unique monsters, add superunique boss
 
@@ -22,16 +17,68 @@ Main issue: there is very little incentive to play through the game with new cha
 
 -- Mausoleum, add more sparkly chests, add more unique monsters, add superunique boss
 
+-- The Cave - add more sparkly chests, add more unique monsters, add superunique boss
+
+-- The Hole - add more sparkly chests, add more unique monsters, add superunique boss
+
+-- Tamoe Highland - add superunique boss with target drops
+
+-- The Pit, add more sparkly chests, add more unique monsters, add superunique boss
+
 -- Barracks, increase the quest reward (give an item used for crafting or transmuting, give a class-specific item)
+
+-- Jail level 1 and 2 - add superunique boss with target drops
+
+- Act 2:
+ 
+-- Halls of the Dead lvl 1 and 2 - add more sparkly chests on nightmare and hell, add more unique monsters, add superunique boss
+
+-- Lost city
+
+-- Ancient Tunnels
+
+-- Canyon of the Magi
+
+-- Fake tombs
+
+- Act 3:
+
+-- Spider forest
+
+-- Arachnid Lair
+
+-- Spider Cavern
+
+-- Great Marsh
+
+-- Swampy pit lvl 1-3
+
+-- Ruined Temple (In Kurast Bazaar)
+
+-- Disused Fane (In Kurast Bazaar)
+
+-- Forgotten Reliquary (In Upper Kurast)
+Act 3 	24 	54 	85 	Forgotten Temple (In Upper Kurast)
+Act 3 	24 	54 	85 	Ruined Fane (In Kurast Causeway)
+Act 3 	24 	54 	85 	Disused Reliquary (In Kurast Causeway) 
+
+- Act 4:
+
+## Rationale:
+
 
 # Difficulty
 Main issue: Diablo 2 is too easy, even when playing Solo Self Found.
 ## Solution proposal:
 - make central quests necessary for progression through the acts harder:
 
--- add low level crafting from act 2
+-- buff Blood Raven and minions. 
 
--- Halls of the Dead
+-- Halls of the Dead monsters higher level and with more superuniques
+
+-- Add superunique boss to Sewers lvl 2
+
+
 
 # Mercenary imbalance
 Main issue: mercenaries are currently not balanced very well, making Act 2 or 3 mercs the de facto best choice.
