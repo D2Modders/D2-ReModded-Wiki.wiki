@@ -2,14 +2,14 @@ Diablo 2 is arguably the second-most influential game of all things Action Role 
 
 Diablo 2 vanilla is not without its problems, however. In the following we chisel out the most harrowing game play and mechanics issues and propose solutions. The goal is to have a rationale where problem, principle, solutions and vision go hand in hand. All things can later be tweaked.
 
-# Progression
+# A) Progression
 Main issue: there is very little incentive to play through the game with new chars and most chars will rush to Hell difficulty. Many items become obsolete in new acts and new difficulties. 
 
-## Solution proposal
-- Make all Act bosses drop minimum drop a unique or a set item on quest completion.
-- Add low level crafting starting from act 2 (see cube recipes later).
-- Add new orbs/shards/stones that enable new cube recipes to upgrade existing gear (see cube recipes later).
-- Make all less-played areas have better drops, higher level monsters for better exp, as well as possibility to target farm items in those areas. Areas in Act 1 could for example be buffed the following way:
+## AS) Solution proposal
+1. Make all Act bosses drop minimum drop a unique or a set item on quest completion.
+2. Add low level crafting starting from act 2 (see cube recipes later).
+3. Add new orbs/shards/stones that enable new cube recipes to upgrade existing gear (see cube recipes later).
+4. Make all less-played areas have better drops, higher level monsters for better exp, as well as possibility to target farm items in those areas. Areas in Act 1 could for example be buffed the following way:
 
 -- Underground Passage, add more sparkly chests, add more unique monsters, add superunique boss
 
@@ -71,35 +71,35 @@ Main issue: there is very little incentive to play through the game with new cha
 
 - Act 5:
 
---
+-- TBA
 
--- 
+-- TBA
 
--- 
+-- TBA
 
-## Rationale:
+## AR) Rationale:
 The more rewards that can be given in each area, the more those areas will be played. Rewards given based on risk/reward will feel rewarding for the players. If each area can give a chance to provide a special type of item or a specific item, those areas will also be played more. 
 
-# Difficulty
+# B) Difficulty
 Main issue: Diablo 2 is too easy, even when playing Solo Self Found.
 ## Solution proposal:
-- make central quests necessary for progression through the acts harder:
+1. make central quests necessary for progression through the acts harder:
 
--- buff Blood Raven and minions. 
+- buff Blood Raven and minions. 
 
--- Halls of the Dead monsters higher level and with more superuniques
+- Halls of the Dead monsters higher level and with more superuniques
 
--- Add superunique boss to Sewers lvl 2
+- Add superunique boss to Sewers lvl 2
 
--- Add higher monster levels to areas that are not directly involved in completing each act.
+- Add higher monster levels to areas that are not directly involved in completing each act.
 
 
-# Mercenary imbalance
+# C) Mercenary imbalance
 Main issue: mercenaries are currently not balanced very well, making Act 2 or 3 mercs the de facto best choice.
 
-## Solution proposal
-- Add auras to all mercenaries. However, we avoid the following auras as they are OP: holy freeze, conviction, salvation, fanaticism, sanctuary
-- Make auras better based on difficulty, so player can swap out mercs or progress the same type of merc
+## CS) Solution proposal
+1. Add auras to all mercenaries. However, we avoid the following auras as they are OP: holy freeze, conviction, salvation, fanaticism, sanctuary
+2. Make auras better based on difficulty, so player can swap out mercs or progress the same type of merc
 - Act 1 mercs
 
 -- Normal Fire: fire arrow, vigor aura
@@ -153,19 +153,19 @@ Main issue: mercenaries are currently not balanced very well, making Act 2 or 3 
 -- Nightmare: might 
 -- Hell: concentration
 
-# Time consumption - grind
+# D) Time consumption - grind
 Main issue: playing Single Player is vastly different from Battle.net online play. The game drops are not single player friendly and it takes too long to find good items for a particular char. 
 
-## Solution proposal
-- Better rune drops.
+## DS) Solution proposal
+1. More frequent rune drops of HRs.
 
-- More unique/rare/set item drops.
+2. More unique/rare/set item drops.
 
-- Targeted farming in designated areas for the most sought after items (the best items should be farmed in end-game areas, though)
+3. Targeted farming in designated areas for the most sought after items (the best items should be farmed in end-game areas, though)
 
-- more TBA
+4. more TBA
 
-# End Game content
+# E) End Game content
 Main issue: the game gets stale after Baal and Cows Hell. Repetitive end game grind makes little sense once a char is strong enough.
 ## Solution proposal
 - Maps
@@ -175,39 +175,44 @@ Main issue: the game gets stale after Baal and Cows Hell. Repetitive end game gr
 - End game personalized set items.
 - ...TBA
 
-# Useless weapons
+# F) Useless weapons
 Main issue: Polearms, axes, mauls, crossbows are all outshined by other weapons that are far superior.
 ## Solution proposal
-Give each weapon type a unique base ability. Unique items of this type will be changed so some might not have the abilities (axes and polearms for example):
+1. Give each weapon type a unique base ability. Unique items of this type will be changed so some might not have the abilities (axes and polearms for example):
 - Polearms: Open wounds, increase range
 - Axes: Critical strike, increase range
 - Mauls: Crushing blow
 - Crossbows: physical pierce, crushing blow
 
-# Diversity in items for better decisions
+# G) Diversity in items for better decisions
 Main issue: some builds and item types are solely BIS. 
 
-## Solution proposal
-- Add 2 x unique elite bows
+## GS) Solution proposal
+- Add 2 x unique elite bows to compete with Windforce but for use in different situations (eg. one for elemental builds, and one for physical damage)
 - Add 
 
-# Useless armors:
+# H) Useless armors
 Main issue: Metal armors (with the exception of Archon Plates) have too high a str req and provide too little defense to matter. Elite soft armors are far superior than their metal counterparts. 
-## Solution proposal:
-- Increase defense on exceptional and elite metal armors drastically to better scale with str reqs.
-- Add flat and % damage reduction to metal armors.
-- Add flat damage and magic reduction to Elite soft armors.
+## HS) Solution proposal
+1. Increase defense on exceptional and elite metal armors drastically to better scale with str reqs.
+2. Add flat and % damage reduction to metal armors (not including Archon plate and Cuirass; 1% for Russet and up to 5% for sacred armor. Could be variable so they vary when spawning with +/- 1%. Makes hunting for bases fun.)
+3. Add flat damage and magic reduction to Elite soft armors (highest being Archon plate).
 
-# Useless skills
-TBA listed.
+# I) Useless skills
+Main issue: many skills are simply not good enough to be maxed. 
 
-# Useless attributes
+## IS) Solution proposal
+Make the best skills (large AOE and damage potential require 3 synergies, while less used skills should require max 2 synergies). Skills should not be completely reworked unless a fundamental flaw (such as Martial Arts skill tree for assassin, could be reworked to auto-release all charges on third hit for example). 
+
+List of skill changes TBA.
+
+# J) Useless attributes
 Main issue: str, dex, vit and energy are very generic and only have little impact on the build type of each char. Energy is the worst offender as it is never useful 
-## Solution proposal
-- add new bonuses to each char for each type of attributes added
+## JS) Solution proposal
+1. add new bonuses to each char for each type of attributes added
 - Sorc
 
--- str:
+-- str: add to stamina
 
 -- dex: 
 
@@ -266,5 +271,75 @@ Main issue: str, dex, vit and energy are very generic and only have little impac
 -- vit:
 
 -- energy:
-# Horadric Cube
+
+# K) Horadric Cube
+Main issue: using the horadric cube is rather limited to upgrading and crafting. This does not really boost the end-game nature of the game.
+TBA
+
+## KS) Solution proposal
+1. Adding more cubing recipes to crafting for more targeting crafting. All weapons, chests, helmets, boots, gloves can be used for crafting. Crafting can be done using all levels of gems, starting with chipped. The level of gem will determine the minimum required level:
+Base lvl reqs:
+Chipped: lvl 20
+Flawed: lvl 30
+Normal: lvl 40
+Flawless: lvl 60
+Perfect: lvl 80
+
+Recipes are the same but only perfect gems will give the highest range of the affixes. It is also possible to add an additional affix to the types of crafting recipes:
+
+- Blood recipe:
+Diamond: attack rating
+Topaz: IAS
+Skull: + dmg undead/demons
+
+- Blood recipe, weapons:
+
+- Blood recipe, chests
+
+- Blood recipe, helmet
+
+- Blood recipe, ring
+
+- Blood recipe, amulet
+
+- Blood recipe, boots
+
+- Blood recipe, gloves
+
+- Blood recipe, belts
+
+
+
+
+
+
+2. Introduce a risk element to upgrading or changing items. Items will have a risk of bricking or losing affixes when upgrading.
+3. Adding new stones/orbs to the game to reach more crafting potential:
+- orb/stone of extraction: can extract essences and dyes out of found items. Useless set, rare or unique items can be cubed into essences that can potentially give a new affix to an item. The affix chosen is random based on the existing item affixes. Extraction of dyes can only be done on items with a color and by using an empty 'flask' item as well. 
+- orb/stone of infusion: can infuse an item with an essence. Risks losing a random affix (25% chance). Can also be used to dye an item by adding the number of dyes that the target item takes up in inventory space.
+- orb/stone of boosting: can be used to upgrade an existing unique or set item with a similar unique item. The new item is boosted to a new tier with new stats (always higher than the previous stats). One 25% Chance guards and one 30% Chance guards would result in a random number with >30% for example.
+- orb/stone of corruption: can be used to add a new random affix to any magic, rare, set or unique item. Can also add sockets. Risks bricking the item (25%) into a random rare.
+4. Adding new item to add additional sockets to chests/helmets/weapons: Larzuk's Perforator.
+
+# L) Melee imbalance
+
+## LS) Solution proposal
+1. 
+
+# M) General balancing
+Main issue: Some 
+
+## MS) Solution proposal
+1. Defense will not change when running.
+2. Doubled base stamina.
+3. Blocking while moving. 
+4. Removing animations from amazon when dodging.
+5. Melee attack deals splash damage. 
+
+# General QoL changes
+Main issue: more than 100 bugs currently exist and many have been fixed by other mods. Many modern issues with hotkeys, adding to stash and inventory, auto gold pickup etc.
+
 ## Solution proposal
+1. Bug fixes implemented (see bug fix list elsewhere)
+2. Stacking of runes and gems.
+3. Move 
