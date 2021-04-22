@@ -2,6 +2,16 @@ Diablo 2 is arguably the second-most influential game of all things Action Role 
 
 Diablo 2 vanilla is not without its problems, however. In the following we chisel out the most harrowing game play and mechanics issues and propose solutions. The goal is to have a rationale where problem, principle, solutions and vision go hand in hand. All things can later be tweaked.
 
+### Outline Table of Topics
+
+|   |   |   |   |   |
+|---|---|---|---|---|
+|  [a-progression](#a-progression) | [b-difficulty](#b-difficulty)  | [c-mercenary-imbalance](#c-mercenary-imbalance)  |   |   |
+|   |   |   |   |   |
+
+-----
+
+
 # A) Progression
 Main issue: there is very little incentive to play through the game with new chars and most chars will rush to Hell difficulty. Many items become obsolete in new acts and new difficulties. 
 
