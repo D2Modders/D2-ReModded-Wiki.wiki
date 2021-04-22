@@ -18,6 +18,11 @@ You follow the road to the east and destroy countless legions that stand in your
 - two
 - three
 
+### Test Collapsible section
+
+<details> Section content here!
+</details>
+
 ## Design Rationale
 [Design Rationale](https://github.com/D2Modders/D2-ReModded-Wiki/wiki/Design-rationale) page (on the right panel)
 
