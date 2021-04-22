@@ -18,9 +18,9 @@ You follow the road to the east and destroy countless legions that stand in your
 - two
 - three
 
-### Test Collapsible section
+### [Test] Collapsible section
 
-<details> Section content here!
+<details> Section content here! using the details tag `<details> Section content here! </details>`
 </details>
 
 ## Design Rationale
