@@ -4,10 +4,11 @@ Diablo 2 vanilla is not without its problems, however. In the following we chise
 
 ### Outline Table of Topics
 
-|   |   |   |   |   |
-|---|---|---|---|---|
-|  [a-progression](#a-progression) | [b-difficulty](#b-difficulty)  | [c-mercenary-imbalance](#c-mercenary-imbalance)  |   |   |
-|   |   |   |   |   |
+|   |   |   |   |   |   |
+|---|---|---|---|---|---|
+|  [a-progression](#a-progression) | [b-difficulty](#b-difficulty)  | [c-mercenary-imbalance](#c-mercenary-imbalance)  | [d-time-consumption---grind](#d-time-consumption---grind)  | [e-end-game-content](#e-end-game-content)  | [f-useless-weapons](#f-useless-weapons)  |
+| [g-diversity-in-items-for-better-decisions](#g-diversity-in-items-for-better-decisions)  | [h-useless-armors](#h-useless-armors)  | [i-useless-skills](#i-useless-skills)  | [j-useless-attributes](#j-useless-attributes)  | [k-horadric-cube](#k-horadric-cube)  | [l-melee-imbalance](#l-melee-imbalance)  |
+| [m-general-balancing](#m-general-balancing)  | [general-qol-changes](#general-qol-changes)  |   |   |   |   |
 
 -----
 
